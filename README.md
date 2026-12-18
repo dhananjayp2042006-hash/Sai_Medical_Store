@@ -1,23 +1,24 @@
-# Sai Medical Store Management System
+# SAI Medical Store Management System — V2
+
 A responsive TYBCA field-project demonstration built with HTML, CSS and JavaScript.
 
 ## Included modules
-- Dashboard with stock, sales, low-stock and expiry summaries
-- Medicine inventory: add, edit, delete, search and filter
-- Billing: generate sample bills and automatically reduce stock
+- Dashboard with medicine count, today's sales, low-stock and expiry alerts
+- Sample inventory and supplier records on first visit (only when no saved demo data exists)
+- Medicine inventory: add, edit, delete, search and status filters
+- Billing: generate a demo bill, reduce stock automatically and view/print a receipt
 - Supplier contact management
-- Sales report and inventory CSV export
-- Responsive design for mobile and desktop
+- Reports: stock units, inventory value, sales history and CSV export
+- Stock-by-category visual chart
+- Dark/light theme toggle
+- Reset Demo Data button
+- Responsive mobile layout
 
-## Run
+## Run locally
 Open `index.html` in a modern browser.
 
 ## Publish on GitHub Pages
-1. Create a GitHub repository, e.g. `smart-medical-store`.
-2. Upload `index.html`, `style.css`, `script.js` and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Choose **Deploy from a branch**, select `main` and `/(root)`, then click **Save**.
-5. Your site will appear at `https://YOUR-USERNAME.github.io/smart-medical-store/`.
+Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository root. In Settings → Pages, choose Deploy from a branch, `main`, and `/(root)`.
 
 ## Important limitations
-This is a front-end academic demo. Data is stored in localStorage in the current browser/device and is not shared between devices. There is no backend database, secure login, online payment, prescription checking or production pharmacy compliance. Use fictional sample data only; do not enter real customer or patient details.
+This is an academic front-end demo. Data is stored in localStorage in the current browser/device and is not shared across devices. It has no server-side database, secure login, online payments, prescription validation, or production pharmacy/tax compliance. Sample medicine entries are fictional demonstration data, not medical advice. Do not enter real customer or patient information.
